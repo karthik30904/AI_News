@@ -1,0 +1,7 @@
+data/articles.json
+__pycache__/
+*.pyc
+.venv/
+
+# uv
+.python-version.local
